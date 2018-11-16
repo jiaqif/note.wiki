@@ -10,12 +10,13 @@
 #### 使用
 
 那么组件代码里
-`export default {`
-  `created () {`
-    `this.$method()`
-  `}`
-`}`
-
+```javascript
+export default {
+  created () {
+    this.$method()
+  }
+}
+```
 ---
 ##### 说明
 挂载到 prototype 上是为了方便组件内直接用 this.$method 来使用，  
