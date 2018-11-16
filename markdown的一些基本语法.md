@@ -21,10 +21,80 @@
 > hello world!
 #### 代码2（多行式）
 ```
-> hello world!
+> hello world!   这里写了2个空格+回车，做到了换行
 > hello world!
 > hello world!
 ```
-> hello world!
-> hello world!
-> hello world! 
+或者
+```
+> hello world!  
+hello world!  
+hello world!  
+```
+#### 多行引用演示  
+相同结果  
+> hello world!  
+> hello world!  
+> hello world!  
+
+#### 代码3（多层嵌套）
+```
+> aaaaaaaaa
+>> bbbbbbbbb
+>>> cccccccccc
+```
+#### 多层嵌套演示
+> aaaaaaaaa
+>> bbbbbbbbb
+>>> cccccccccc
+
+### 行内标记
+注：用 ` 标记将**代码块变成一行**
+#### 代码
+```
+标记之外`hello world`标记之外
+```
+#### 演示
+标记之外`hello world`标记之外
+
+### 代码块
+注：用 ``` 生成代码块
+
+```
+<div>   
+    <div></div>
+    <div></div>
+    <div></div>
+</div>
+```
+#### 或者用 ```javascript 生成带语法颜色的代码块
+根据不同的语言配置不同的代码着色
+```javascript
+var num = 0;
+for (var i = 0; i < 5; i++) {
+    num+=i;
+}
+console.log(num);
+```
+
+### 插入链接
+##### 代码
+```javascript
+[百度1](http://www.baidu.com/ "百度一下")  
+```
+##### 演示
+[百度1](http://www.baidu.com/ "百度一下")  
+
+### 插入图片
+基本格式
+```
+![](URL title)
+![baidu](http://www.baidu.com/img/bdlogo.gif "百度logo")
+```
+![baidu](http://www.baidu.com/img/bdlogo.gif "百度logo")
+
+### 图片带有链接
+```
+[![baidu](http://www.baidu.com/img/bdlogo.gif "百度logo")](http://www.baidu.com)
+```
+[![baidu](http://www.baidu.com/img/bdlogo.gif "百度logo")](http://www.baidu.com)
