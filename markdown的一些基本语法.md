@@ -1,5 +1,5 @@
 ### 标题
-> #后面保持空格
+` #后面保持空格`
 ```
 # h1
 ## h2
@@ -19,3 +19,12 @@
 `> hello world!  单行式`
 #### 引用演示
 > hello world!
+#### 代码2（多行式）
+```
+> hello world!
+> hello world!
+> hello world!
+```
+> hello world!
+> hello world!
+> hello world! 
