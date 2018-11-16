@@ -98,3 +98,46 @@ console.log(num);
 [![baidu](http://www.baidu.com/img/bdlogo.gif "百度logo")](http://www.baidu.com)
 ```
 [![baidu](http://www.baidu.com/img/bdlogo.gif "百度logo")](http://www.baidu.com)
+
+### 有序列表
+注：序列 `.` 后保持空格
+##### 代码
+```
+1. one
+2. two
+3. three
+```
+##### 演示
+1. one
+2. two
+3. three
+
+### 无序列表
+##### 代码
+```
+* one
+* two
+* three
+```
+##### 演示
+* one
+* two
+* three
+
+#### 列表嵌套
+##### 代码
+```
+1. one
+    1. one-1
+    2. one-2
+2. two
+    * two-1
+    * two-2
+```
+##### 演示
+1. one
+    1. one-1
+    2. one-2
+2. two
+    * two-1
+    * two-2
