@@ -58,3 +58,22 @@ export default {
 
 this.reload()  //调用刷新页面
 ```
+
+## ios移动端 软键盘收起后，页面内容不下滑
+我是在微信中遇到的   
+这是因为，ios系统下，键盘事件触发，导致 `position: fixed` 失效，导致显示的问题。   
+
+我的解决办法是强制它滚动   
+```javascript
+    scrollContent() {
+        this.timeout = setTimeout(() => {
+            this.scrollToEnd()
+        }, 150)
+    },
+    scrollToEnd() {
+        document.body.scrollTop = document.body.scrollHeight
+    },
+    clearSrcoll() {
+        clearTimeout(this.timeout)
+    },
+```
